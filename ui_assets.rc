@@ -1,0 +1,6 @@
+#include "src/resources/ui_resources.h"
+
+IDR_UI_BALL_PNG     RCDATA "assets/ui/ball.png"
+IDR_UI_GK_GLOVE_PNG RCDATA "assets/ui/gkglove.png"
+IDR_UI_LAMBDA_PNG   RCDATA "assets/ui/lambdalogo.png"
+IDR_UI_EXPERIMENTAL_PNG RCDATA "assets/ui/experimental.png"

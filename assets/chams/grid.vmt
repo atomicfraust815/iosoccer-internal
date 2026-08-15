@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "ios_chams/grid"
+	"$model" "1"
+	"$nofog" "1"
+	"$selfillum" "1"
+	"$halflambert" "1"
+}

@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "ios_chams/energy"
+	"$model" "1"
+	"$nofog" "1"
+	"$additive" "1"
+	"$translucent" "1"
+	"$vertexalpha" "1"
+}

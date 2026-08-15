@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}</ProjectGuid>
+    <RootNamespace>iosoccerinternal</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets" />
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>false</SDLCheck>
+      <AdditionalIncludeDirectories>$(ProjectDir)src</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <AdditionalOptions>%(AdditionalOptions)</AdditionalOptions>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\interfaces\interfaces.cpp" />
+    <ClCompile Include="src\hooks\hooks.cpp" />
+    <ClCompile Include="src\hooks\d3d9hook.cpp" />
+    <ClCompile Include="src\features\camera.cpp" />
+    <ClCompile Include="src\features\ball_esp.cpp" />
+    <ClCompile Include="src\features\auto_gk.cpp" />
+    <ClCompile Include="src\features\sound.cpp" />
+    <ClCompile Include="src\features\aim_shot.cpp" />
+    <ClCompile Include="src\features\auto_pass.cpp" />
+    <ClCompile Include="src\features\auto_defense.cpp" />
+    <ClCompile Include="src\features\game_events.cpp" />
+    <ClCompile Include="src\features\offside.cpp" />
+    <ClCompile Include="src\features\aerial.cpp" />
+    <ClCompile Include="src\features\chams.cpp" />
+    <ClCompile Include="src\features\world_visuals.cpp" />
+    <ClCompile Include="src\features\radar.cpp" />
+    <ClCompile Include="src\features\player_visuals.cpp" />
+    <ClCompile Include="src\features\view.cpp" />
+    <ClCompile Include="src\utils\config.cpp" />
+    <ClCompile Include="src\thirdparty\imgui\imgui.cpp" />
+    <ClCompile Include="src\thirdparty\imgui\imgui_draw.cpp" />
+    <ClCompile Include="src\thirdparty\imgui\imgui_tables.cpp" />
+    <ClCompile Include="src\thirdparty\imgui\imgui_widgets.cpp" />
+    <ClCompile Include="src\thirdparty\imgui\imgui_impl_dx9.cpp" />
+    <ClCompile Include="src\thirdparty\imgui\imgui_impl_win32.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="ui_assets.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\offsets.hpp" />
+    <ClInclude Include="src\utils\pattern_scan.hpp" />
+    <ClInclude Include="src\utils\memory.hpp" />
+    <ClInclude Include="src\utils\config.hpp" />
+    <ClInclude Include="src\utils\ui_state.hpp" />
+    <ClInclude Include="src\interfaces\interfaces.hpp" />
+    <ClInclude Include="src\features\ball_trail.hpp" />
+    <ClInclude Include="src\features\view.hpp" />
+    <ClInclude Include="src\utils\logger.hpp" />
+    <ClInclude Include="src\hooks\hooks.hpp" />
+    <ClInclude Include="src\hooks\d3d9hook.hpp" />
+    <ClInclude Include="src\features\camera.hpp" />
+    <ClInclude Include="src\features\ball_esp.hpp" />
+    <ClInclude Include="src\features\auto_gk.hpp" />
+    <ClInclude Include="src\features\auto_pass.hpp" />
+    <ClInclude Include="src\features\sound.hpp" />
+    <ClInclude Include="src\thirdparty\sounds\sounds_data.h" />
+    <ClInclude Include="src\features\net_info.hpp" />
+    <ClInclude Include="src\features\engine_client.hpp" />
+    <ClInclude Include="src\features\game_events.hpp" />
+    <ClInclude Include="src\features\chams.hpp" />
+    <ClInclude Include="src\features\world_visuals.hpp" />
+    <ClInclude Include="src\features\visual_master.hpp" />
+    <ClInclude Include="src\features\radar.hpp" />
+    <ClInclude Include="src\features\player_visuals.hpp" />
+    <ClInclude Include="src\resources\ui_resources.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="assets\ui\ball.png" />
+    <Image Include="assets\ui\gkglove.png" />
+    <Image Include="assets\ui\experimental.png" />
+    <Image Include="assets\ui\lambdalogo.png" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+</Project>
